@@ -1,0 +1,32 @@
+jalankan perintah:
+
+---------------------------------------------------------------
+php artisan make:model Menu
+---------------------------------------------------------------
+
+pada terminal untuk membuat file models menu, setelah berhasil masukan script di bawah ini ke dalam file migrasinya
+
+
+----------------------------------------------------------------
+
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Menu extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'nama_menu',
+        'harga',
+        'deskripsi',
+        'stok',
+    ];
+}
+
+
+---------------------------------------------------------------
